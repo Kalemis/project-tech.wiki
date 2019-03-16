@@ -14,7 +14,7 @@
 - Filter options
 
 #### Conclusion
-I think both have interesting aspects. But when looking for a more serious relationship, I think that filter options are the way to go. 
+I think both have interesting aspects. But when looking for a more serious relationship, I think that filter options are the way to go. I also think that with apps like Tinder you only judge on appearance which can't be a good basis.
 
 ## Research
 
