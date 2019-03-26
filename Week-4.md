@@ -1,4 +1,4 @@
-## User profile & Playful interaction
+## Config & Requirements
 
 ### Linters
 In de les hadden we al wat uitgezocht over verschillende linters. Ik heb voor dit project gekozen voor ESLint, een volgens mij hele populaire linter. Ik heb bewust gekozen voor alleen een JavaScript linter en niet voor CSS aangezien ik mijn CSS op mijn eigen manier schrijf en best wel een hekel heb aan zoiets als beautyifier. 
