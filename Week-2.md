@@ -1,6 +1,8 @@
 ## Registering & Functionalities
 
 ### Job stories
+Bij het uitkiezen van job stories heb ik de volgende overwogen.
+
 - Wanneer ik op de website kom wil ik een account kunnen aanmaken zodat ik een passend profiel kan aanmaken.
 - Wanneer ik mijn account aan het aanmaken ben wil ik er doorheen geleid worden zodat ik niet teveel moeite heb met de informatie opschrijven die nodig is.
 - Wanneer ik onderweg ben en niet weet waar ik naar op zoek ben wil ik kunnen browsen zodat ik wellicht iemand tegenkom die mij aanspreekt.
