@@ -6,10 +6,13 @@ This dating app is meant for people who are looking for a serious relationship. 
 To enhance this you can also search for someone that matches your requirements. You can filter on things like age and date.
 
 Register
+
 ![Register](https://github.com/Kalemis/Assignments/blob/master/artboards/Register.jpg)
 
 Home page (when logged in)
+
 ![Home](https://github.com/Kalemis/Assignments/blob/master/artboards/Home.jpg)
 
 Profile
+
 ![Profile](https://github.com/Kalemis/Assignments/blob/master/artboards/Profile%20%E2%80%93%20with%20talking%20history.jpg)
