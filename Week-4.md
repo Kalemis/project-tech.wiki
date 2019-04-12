@@ -1,5 +1,12 @@
 ## Config & Requirements
 
+## Editor
+Mijn editor heb ik in default styling gelaten. Ik werk hier al een tijdje mee en ik vind het fijn dat het er op visual studio code als in visual studio alles hetzelfde eruit ziet. Voor mijn werk werk ik ook veel samen en iedereen gebruikt de default styling wat het samenwerken prettiger maakt. Wanneer je met iemand meekijkt hoef je niet te wennen aan de nieuwe kleuren en weet je gelijk wat het betekent. 
+
+Zo ziet mijn editor eruit: 
+
+![Editor](https://github.com/Kalemis/Assignments/blob/master/Schermafbeelding%202019-04-12%20om%2011.23.02.png)
+
 ### Linters
 In de les hadden we al wat uitgezocht over verschillende linters. Ik heb voor dit project gekozen voor ESLint, een volgens mij hele populaire linter. Ik heb bewust gekozen voor alleen een JavaScript linter en niet voor CSS aangezien ik mijn CSS op mijn eigen manier schrijf en best wel een hekel heb aan zoiets als beautyifier. 
 
