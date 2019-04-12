@@ -12,6 +12,24 @@ In de les hadden we al wat uitgezocht over verschillende linters. Ik heb voor di
 
 Het installeren van de linter was niet heel lastig, sprak vrijwel voor zich. Vervolgens kreeg je in de command line een vragenlijstje met o.a. de vraag of je een standaard style guide wilde gebruiken. Na het lezen van [dit artikel](https://medium.com/@uistephen/style-guides-for-linting-ecmascript-2015-eslint-common-google-airbnb-6c25fd3dff0) heb ik gekozen voor google aangezien airbnb vooral voor React schijnt te zijn. Ook was ik gewoon benieuwd naar hoe Google dat deed.
 
+### Usability test
+
+#### Home
+![Home](https://github.com/Kalemis/Assignments/blob/master/artboards/3215.jpeg)
+
+Op de homepagina ligt de focus duidelijk op de foto's, dat is ook de bedoeling. Natuurlijk trekt de ene foto meer aandacht dan de andere maar dat ligt dan aan het kleurgebruik in de foto en is dus buiten mijn bereik.
+
+#### Login 
+![Log in](https://github.com/Kalemis/Assignments/blob/master/artboards/3216.jpeg)
+
+De login pagina is een standaard formulier en hier wordt ook goed de aandacht op gevestigd. De login button mag misschien wat meer opvallen door het bijvoorbeeld in een andere kleur te doen. Alleen valt het dan wellicht uit het kleurenschema van de app. Dus dat is een afweging die nog gemaakt moet worden.
+
+
+#### Profile 
+![Profile](https://github.com/Kalemis/Assignments/blob/master/artboards/3217.jpeg)
+
+De profielpagina trekt goed de aandacht naar de foto en de informatie over de persoon. Er zou wat meer focus op de pijltjes mogen liggen om naar de volgende foto's te gaan.
+
 ### Requirement list
 **- Wanneer ik op de overzichtspagina ben wil ik kunnen filteren zodat ik iemand kan vinden die past bij mijn criteria.**
 
